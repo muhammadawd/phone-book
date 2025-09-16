@@ -1,0 +1,268 @@
+[
+    {
+        "name_ar": "الرياض",
+        "name_en": "Riyadh",
+        "lat": 24.7136,
+        "lng": 46.6753,
+        "region": "الرياض"
+    },
+    {
+        "name_ar": "الخرج",
+        "name_en": "Al Kharj",
+        "lat": 24.1575,
+        "lng": 47.3414,
+        "region": "الرياض"
+    },
+    {
+        "name_ar": "المجمعة",
+        "name_en": "Al Majma'ah",
+        "lat": 25.8773,
+        "lng": 45.3060,
+        "region": "الرياض"
+    },
+    {
+        "name_ar": "الزلفي",
+        "name_en": "Al Zulfi",
+        "lat": 26.1833,
+        "lng": 45.7749,
+        "region": "الرياض"
+    },
+    {
+        "name_ar": "الأفلاج",
+        "name_en": "Al Aflaq",
+        "lat": 23.8572,
+        "lng": 47.2350,
+        "region": "الرياض"
+    },
+    {
+        "name_ar": "عنيزة",
+        "name_en": "Unayzah",
+        "lat": 26.0330,
+        "lng": 43.9770,
+        "region": "القصيم"
+    },
+    {
+        "name_ar": "الرس",
+        "name_en": "Ar Rass",
+        "lat": 25.9117,
+        "lng": 43.6667,
+        "region": "القصيم"
+    },
+    {
+        "name_ar": "البكيرية",
+        "name_en": "Al Bukayriyah",
+        "lat": 26.3400,
+        "lng": 43.7194,
+        "region": "القصيم"
+    },
+    {
+        "name_ar": "المدينة المنورة",
+        "name_en": "Medina",
+        "lat": 24.4657,
+        "lng": 39.6117,
+        "region": "المدينة المنورة"
+    },
+    {
+        "name_ar": "ينبع",
+        "name_en": "Yanbu",
+        "lat": 24.0891,
+        "lng": 38.0582,
+        "region": "المدينة المنورة"
+    },
+    {
+        "name_ar": "العلا",
+        "name_en": "Al-Ula",
+        "lat": 26.5453,
+        "lng": 37.9408,
+        "region": "المدينة المنورة"
+    },
+    {
+        "name_ar": "الرايس",
+        "name_en": "Al Rays",
+        "lat": 22.7587,
+        "lng": 38.7294,
+        "region": "المدينة المنورة"
+    },
+    {
+        "name_ar": "الطائف",
+        "name_en": "Taif",
+        "lat": 21.2854,
+        "lng": 40.4202,
+        "region": "مكة المكرمة"
+    },
+    {
+        "name_ar": "جدة",
+        "name_en": "Jeddah",
+        "lat": 21.2854,
+        "lng": 39.2376,
+        "region": "مكة المكرمة"
+    },
+    {
+        "name_ar": "الجموم",
+        "name_en": "Al Jamum",
+        "lat": 21.5483,
+        "lng": 39.2133,
+        "region": "مكة المكرمة"
+    },
+    {
+        "name_ar": "رابغ",
+        "name_en": "Rabigh",
+        "lat": 22.7330,
+        "lng": 38.9433,
+        "region": "مكة المكرمة"
+    },
+    {
+        "name_ar": "تبوك",
+        "name_en": "Tabuk",
+        "lat": 28.3832,
+        "lng": 36.5667,
+        "region": "تبوك"
+    },
+    {
+        "name_ar": "حقل",
+        "name_en": "Haql",
+        "lat": 29.5921,
+        "lng": 35.5571,
+        "region": "تبوك"
+    },
+    {
+        "name_ar": "الوجه",
+        "name_en": "Al Wajh",
+        "lat": 25.9881,
+        "lng": 37.2216,
+        "region": "تبوك"
+    },
+    {
+        "name_ar": "تيماء",
+        "name_en": "Tayma",
+        "lat": 27.4370,
+        "lng": 38.3270,
+        "region": "تبوك"
+    },
+    {
+        "name_ar": "الدمام",
+        "name_en": "Dammam",
+        "lat": 26.4207,
+        "lng": 49.9777,
+        "region": "الشرقية"
+    },
+    {
+        "name_ar": "الخبر",
+        "name_en": "Khobar",
+        "lat": 26.2390,
+        "lng": 50.1971,
+        "region": "الشرقية"
+    },
+    {
+        "name_ar": "الأحساء",
+        "name_en": "Al Ahsa",
+        "lat": 25.3543,
+        "lng": 49.5880,
+        "region": "الشرقية"
+    },
+    {
+        "name_ar": "القطيف",
+        "name_en": "Qatif",
+        "lat": 26.4686,
+        "lng": 49.9985,
+        "region": "الشرقية"
+    },
+    {
+        "name_ar": "الجبيل",
+        "name_en": "Jubail",
+        "lat": 27.0290,
+        "lng": 49.6604,
+        "region": "الشرقية"
+    },
+    {
+        "name_ar": "الخفجي",
+        "name_en": "Al Khobar",
+        "lat": 27.0333,
+        "lng": 49.6657,
+        "region": "الشرقية"
+    },
+    {
+        "name_ar": "بقيق",
+        "name_en": "Buqayq",
+        "lat": 25.3552,
+        "lng": 49.7619,
+        "region": "الشرقية"
+    },
+    {
+        "name_ar": "الطائف",
+        "name_en": "Ta'if",
+        "lat": 21.2854,
+        "lng": 40.4202,
+        "region": "مكة المكرمة"
+    },
+    {
+        "name_ar": "سكاكا",
+        "name_en": "Sakaka",
+        "lat": 29.9792,
+        "lng": 40.2025,
+        "region": "الجوف"
+    },
+    {
+        "name_ar": "دومة الجندل",
+        "name_en": "Duma al-Jandal",
+        "lat": 29.7731,
+        "lng": 41.1837,
+        "region": "الجوف"
+    },
+    {
+        "name_ar": "القريات",
+        "name_en": "Al Qurayyat",
+        "lat": 30.6625,
+        "lng": 38.9400,
+        "region": "الجوف"
+    },
+    {
+        "name_ar": "رفحاء",
+        "name_en": "Rafhaa",
+        "lat": 30.6667,
+        "lng": 41.0175,
+        "region": "الشمالية"
+    },
+    {
+        "name_ar": "عرعر",
+        "name_en": "Arar",
+        "lat": 30.0020,
+        "lng": 41.0367,
+        "region": "الشمالية"
+    },
+    {
+        "name_ar": "طريف",
+        "name_en": "Turaif",
+        "lat": 30.2641,
+        "lng": 38.7260,
+        "region": "الشمالية"
+    },
+    {
+        "name_ar": "الحدود الشمالية",
+        "name_en": "Northern Borders",
+        "lat": 30.5994,
+        "lng": 41.0539,
+        "region": "الشمالية"
+    },
+    {
+        "name_ar": "بريدة",
+        "name_en": "Buraidah",
+        "lat": 26.3549,
+        "lng": 43.9793,
+        "region": "القصيم"
+    },
+    {
+        "name_ar": "الطائف",
+        "name_en": "Ta'if",
+        "lat": 21.2854,
+        "lng": 40.4202,
+        "region": "مكة المكرمة"
+    },
+    {
+        "name_ar": "مكة المكرمة",
+        "name_en": "Mecca",
+        "lat": 21.4225,
+        "lng": 39.8262,
+        "region": "مكة المكرمة"
+    }
+]

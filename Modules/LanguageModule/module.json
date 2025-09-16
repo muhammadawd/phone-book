@@ -1,0 +1,13 @@
+{
+    "name": "LanguageModule",
+    "alias": "languagemodule",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\LanguageModule\\Providers\\LanguageModuleServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

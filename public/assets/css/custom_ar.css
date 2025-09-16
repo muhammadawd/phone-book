@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Readex+Pro:wght@160..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+
+@font-face {
+    font-family: 'FS Albert Arabic';
+    src: url('./fonts/FSAlbertArabic-Regular.eot');
+    src: url('./fonts/FSAlbertArabic-Regular.eot?#iefix') format('embedded-opentype'), url('./fonts/FSAlbertArabic-Regular.woff2') format('woff2'), url('./fonts/FSAlbertArabic-Regular.woff') format('woff'), url('./fonts/FSAlbertArabic-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+html[lang="ar"] body, html[lang="ar"] .section, html[lang="ar"] .h1, html[lang="ar"] .h2, html[lang="ar"] .h3, html[lang="ar"] .h4,
+html[lang="ar"] .h5, html[lang="ar"] .h6, h1, html[lang="ar"] h2, html[lang="ar"] h3, html[lang="ar"] h4, html[lang="ar"] h5, html[lang="ar"] h6, html[lang="ar"] div,
+html[lang="ar"] .ui-input, html[lang="ar"] input, html[lang="ar"] button, html[lang="ar"] .apexcharts-text tspan, html[lang="ar"] .apexcharts-legend-text {
+    /*font-family: 'FS Albert Arabic', sans-serif !important;*/
+    font-family: 'Readex Pro', sans-serif !important;
+    /*font-family: 'Alexandria', sans-serif !important;*/
+}
+

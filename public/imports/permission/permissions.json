@@ -1,0 +1,424 @@
+[
+    {
+        "name": "all-suppliers",
+        "ar": {
+            "title": "عرض جميع الموردين",
+            "for": "الموردين"
+        },
+        "en": {
+            "title": "All Suppliers",
+            "for": "Suppliers"
+        }
+    },
+    {
+        "name": "create-supplier",
+        "ar": {
+            "title": "اضافة الموردين",
+            "for": "الموردين"
+        },
+        "en": {
+            "title": "Create Suppliers",
+            "for": "Suppliers"
+        }
+    },
+    {
+        "name": "update-supplier",
+        "ar": {
+            "title": " تعديل الموردين ",
+            "for": "الموردين"
+        },
+        "en": {
+            "title": "Update Suppliers",
+            "for": "Suppliers"
+        }
+    },
+    {
+        "name": "delete-supplier",
+        "ar": {
+            "title": "حذف الموردين ",
+            "for": "الموردين"
+        },
+        "en": {
+            "title": "Delete Suppliers",
+            "for": "Suppliers"
+        }
+    },
+    {
+        "name": "show-supplier",
+        "ar": {
+            "title": "عرض الموردين ",
+            "for": "الموردين"
+        },
+        "en": {
+            "title": "Show Suppliers",
+            "for": "Suppliers"
+        }
+    },
+
+    {
+        "name": "all-plans",
+        "ar": {
+            "title": "عرض جميع خطط الاشتراك",
+            "for": "خطط الاشتراك"
+        },
+        "en": {
+            "title": "All Plans",
+            "for": "Plans"
+        }
+    },
+    {
+        "name": "create-plan",
+        "ar": {
+            "title": "اضافة خطط الاشتراك",
+            "for": "خطط الاشتراك"
+        },
+        "en": {
+            "title": "Create Plans",
+            "for": "Plans"
+        }
+    },
+    {
+        "name": "update-plan",
+        "ar": {
+            "title": " تعديل خطط الاشتراك ",
+            "for": "خطط الاشتراك"
+        },
+        "en": {
+            "title": "Update Plans",
+            "for": "Plans"
+        }
+    },
+    {
+        "name": "delete-plan",
+        "ar": {
+            "title": "حذف خطط الاشتراك ",
+            "for": "خطط الاشتراك"
+        },
+        "en": {
+            "title": "Delete Plans",
+            "for": "Plans"
+        }
+    },
+    {
+        "name": "show-plan",
+        "ar": {
+            "title": "عرض خطط الاشتراك ",
+            "for": "خطط الاشتراك"
+        },
+        "en": {
+            "title": "Show Plans",
+            "for": "Plans"
+        }
+    },
+
+    {
+        "name": "all-organizations",
+        "ar": {
+            "title": "عرض جميع المؤسسات",
+            "for": "المؤسسات"
+        },
+        "en": {
+            "title": "All Organizations",
+            "for": "Organizations"
+        }
+    },
+    {
+        "name": "create-organization",
+        "ar": {
+            "title": "اضافة المؤسسات",
+            "for": "المؤسسات"
+        },
+        "en": {
+            "title": "Create Organizations",
+            "for": "Organizations"
+        }
+    },
+    {
+        "name": "update-organization",
+        "ar": {
+            "title": "تعديل المؤسسات",
+            "for": "المؤسسات"
+        },
+        "en": {
+            "title": "Update Organizations",
+            "for": "Organizations"
+        }
+    },
+    {
+        "name": "delete-organization",
+        "ar": {
+            "title": "حذف المؤسسات",
+            "for": "المؤسسات"
+        },
+        "en": {
+            "title": "Delete Organizations",
+            "for": "Organizations"
+        }
+    },
+    {
+        "name": "show-organization",
+        "ar": {
+            "title": "عرض المؤسسات",
+            "for": "المؤسسات"
+        },
+        "en": {
+            "title": "Show Organizations",
+            "for": "Organizations"
+        }
+    },
+
+    {
+        "name": "all-assets",
+        "ar": {
+            "title": "عرض جميع الاصول",
+            "for": "الاصول"
+        },
+        "en": {
+            "title": "All Assets",
+            "for": "Assets"
+        }
+    },
+    {
+        "name": "create-asset",
+        "ar": {
+            "title": "اضافة اصول",
+            "for": "الاصول"
+        },
+        "en": {
+            "title": "Create Assets",
+            "for": "Assets"
+        }
+    },
+    {
+        "name": "update-asset",
+        "ar": {
+            "title": " تعديل الاصول ",
+            "for": "الاصول"
+        },
+        "en": {
+            "title": "Update Assets",
+            "for": "Assets"
+        }
+    },
+    {
+        "name": "delete-asset",
+        "ar": {
+            "title": "حذف الاصول ",
+            "for": "الاصول"
+        },
+        "en": {
+            "title": "Delete Assets",
+            "for": "Assets"
+        }
+    },
+    {
+        "name": "show-asset",
+        "ar": {
+            "title": "عرض الاصول ",
+            "for": "الاصول"
+        },
+        "en": {
+            "title": "Show Assets",
+            "for": "Assets"
+        }
+    },
+
+    {
+        "name": "all-roles",
+        "ar": {
+            "title": "عرض جميع الصلاحيات",
+            "for": "الصلاحيات"
+        },
+        "en": {
+            "title": "All Roles",
+            "for": "Roles"
+        }
+    },
+    {
+        "name": "create-role",
+        "ar": {
+            "title": "اضافة الصلاحيات",
+            "for": "الصلاحيات"
+        },
+        "en": {
+            "title": "Create Role",
+            "for": "Roles"
+        }
+    },
+    {
+        "name": "update-role",
+        "ar": {
+            "title": " تعديل الصلاحيات ",
+            "for": "الصلاحيات"
+        },
+        "en": {
+            "title": "Update Role",
+            "for": "Roles"
+        }
+    },
+    {
+        "name": "delete-role",
+        "ar": {
+            "title": "حذف الصلاحيات ",
+            "for": "الصلاحيات"
+        },
+        "en": {
+            "title": "Delete Role",
+            "for": "Roles"
+        }
+    },
+    {
+        "name": "show-role",
+        "ar": {
+            "title": "عرض الصلاحية ",
+            "for": "الصلاحيات"
+        },
+        "en": {
+            "title": "Show Role",
+            "for": "Roles"
+        }
+    },
+    {
+        "name": "all-branches",
+        "ar": {
+            "title": "عرض جميع الفروع",
+            "for": "الفروع"
+        },
+        "en": {
+            "title": "All Branches",
+            "for": "Branches"
+        }
+    },
+    {
+        "name": "create-branch",
+        "ar": {
+            "title": "اضافة الفروع",
+            "for": "الفروع"
+        },
+        "en": {
+            "title": "Create Branches",
+            "for": "Branches"
+        }
+    },
+    {
+        "name": "update-branch",
+        "ar": {
+            "title": " تعديل الفروع ",
+            "for": "الفروع"
+        },
+        "en": {
+            "title": "Update Branches",
+            "for": "Branches"
+        }
+    },
+    {
+        "name": "delete-branch",
+        "ar": {
+            "title": "حذف الفرع ",
+            "for": "الفروع"
+        },
+        "en": {
+            "title": "Delete Branches",
+            "for": "Branches"
+        }
+    },
+    {
+        "name": "show-branch",
+        "ar": {
+            "title": "عرض الفرع ",
+            "for": "الفروع"
+        },
+        "en": {
+            "title": "Show Branches",
+            "for": "Branches"
+        }
+    },
+    {
+        "name": "all-admins",
+        "ar": {
+            "title": "عرض جميع المستخدمين",
+            "for": "المستخدمين"
+        },
+        "en": {
+            "title": "All Admins",
+            "for": "Admins"
+        }
+    },
+    {
+        "name": "create-admin",
+        "ar": {
+            "title": "اضافة المستخدمين",
+            "for": "المستخدمين"
+        },
+        "en": {
+            "title": "Create Admin",
+            "for": "Admins"
+        }
+    },
+    {
+        "name": "update-admin",
+        "ar": {
+            "title": " تعديل المستخدمين ",
+            "for": "المستخدمين"
+        },
+        "en": {
+            "title": "Update Admin",
+            "for": "Admins"
+        }
+    },
+    {
+        "name": "delete-admin",
+        "ar": {
+            "title": "حذف المستخدمين ",
+            "for": "المستخدمين"
+        },
+        "en": {
+            "title": "Delete Admin",
+            "for": "Admins"
+        }
+    },
+    {
+        "name": "show-admin",
+        "ar": {
+            "title": "عرض المستخدم ",
+            "for": "المستخدمين"
+        },
+        "en": {
+            "title": "Show Admin",
+            "for": "Admins"
+        }
+    },
+    {
+        "name": "show-admin-login-registry",
+        "ar": {
+            "title": "عرض  سجل دخول المستخدم ",
+            "for": "المستخدمين"
+        },
+        "en": {
+            "title": "Show Admin Login Registry",
+            "for": "Admins"
+        }
+    },
+    {
+        "name": "site-setting",
+        "ar": {
+            "title": "الاعدادات العامة",
+            "for": "الاعدادات"
+        },
+        "en": {
+            "title": "General Settings",
+            "for": "Settings"
+        }
+    },
+    {
+        "name": "site-logger",
+        "ar": {
+            "title": "سجل النظام",
+            "for": "الاعدادات"
+        },
+        "en": {
+            "title": "System Logs",
+            "for": "Settings"
+        }
+    }
+]

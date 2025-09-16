@@ -1,0 +1,6 @@
+{
+    "AdminModule": true,
+    "CommonModule": true,
+    "DashboardModule": true,
+    "LanguageModule": true
+}

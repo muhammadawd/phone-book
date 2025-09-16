@@ -1,0 +1,27 @@
+[
+    {
+        "name": "feature-1",
+        "title_ar": "خاصية ١",
+        "title_en": "-"
+    },
+    {
+        "name": "feature-2",
+        "title_ar": "خاصية ٢",
+        "title_en": "-"
+    },
+    {
+        "name": "feature-3",
+        "title_ar": "خاصية ٣",
+        "title_en": "-"
+    },
+    {
+        "name": "feature-4",
+        "title_ar": "خاصية ٤",
+        "title_en": "-"
+    },
+    {
+        "name": "feature-5",
+        "title_ar": "خاصية ٥",
+        "title_en": "-"
+    }
+]
