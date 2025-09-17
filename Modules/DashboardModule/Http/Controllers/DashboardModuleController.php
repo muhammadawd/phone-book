@@ -30,6 +30,11 @@ class DashboardModuleController extends Controller
         return view('dashboardmodule::contacts.index', compact('contacts'));
     }
 
+    public function createContactsBulk(Request $request)
+    {
+        return view('dashboardmodule::contacts.createBulk');
+    }
+
     public function createContacts(Request $request)
     {
         return view('dashboardmodule::contacts.create');
@@ -39,6 +44,12 @@ class DashboardModuleController extends Controller
     {
         $request_data = $request->all();
         return $this->contactService->create($request_data);
+    }
+
+    public function handleCreateContactBulk(Request $request)
+    {
+        $request_data = $request->all();
+        return $this->contactService->createBulk($request_data);
     }
 
     public function editContacts(Request $request, $id)
@@ -71,5 +82,41 @@ class DashboardModuleController extends Controller
             session()->put('locale', $locale);
         }
         return redirect()->back();
+    }
+
+    public function downloadSample()
+    {
+        $filename = "contact_sample.csv";
+
+        // CSV Header
+        $columns = ['Name', 'Phone', 'Job', 'Address'];
+
+        // Example Data
+        $data = [
+            ['John Doe', '1234567890', 'Developer', '123 Street, City'],
+            ['Jane Smith', '0987654321', 'Designer', '456 Avenue, Town'],
+        ];
+
+        // Open memory as file
+        $handle = fopen('php://temp', 'r+');
+
+        // Write header
+        fputcsv($handle, $columns);
+
+        // Write rows
+        foreach ($data as $row) {
+            fputcsv($handle, $row);
+        }
+
+        rewind($handle);
+
+        // Get content
+        $csvContent = stream_get_contents($handle);
+        fclose($handle);
+
+        return response($csvContent, 200, [
+            'Content-Type' => 'text/csv',
+            'Content-Disposition' => "attachment; filename=\"$filename\"",
+        ]);
     }
 }

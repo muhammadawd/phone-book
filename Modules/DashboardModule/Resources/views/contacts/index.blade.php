@@ -42,6 +42,10 @@
                        class="btn btn-flex btn-primary h-40px fs-7 fw-bold">
                         {{__('trans.create')}}
                     </a>
+                    <a href="{{route('createContactsBulk')}}"
+                       class="btn btn-flex btn-primary h-40px fs-7 fw-bold">
+                        {{__('trans.create_bulk')}}
+                    </a>
                 </div>
                 {{--                @endcan--}}
             </div>

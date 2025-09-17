@@ -23,6 +23,14 @@ trait MainServiceHelper
         ]);
     }
 
+    protected function validationCreateBulkContact(&$data)
+    {
+        return validator($data,[
+            'file' => 'required|mimes:csv|max:2048',
+            'country_slug' => 'required',
+        ]);
+    }
+
     protected function validationUpdateContact(&$data)
     {
         return validator($data,[

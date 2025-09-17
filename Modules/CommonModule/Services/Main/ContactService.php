@@ -4,6 +4,7 @@
 namespace Modules\CommonModule\Services\Main;
 
 
+use Carbon\Carbon;
 use Modules\CommonModule\Entities\Contacts;
 
 class ContactService
@@ -70,6 +71,38 @@ class ContactService
             ]);
         }
         $item = $this->contactModel->create($data);
+        return return_msg(true, "", $item);
+    }
+
+    public function createBulk($data)
+    {
+        $validation = $this->validationCreateBulkContact($data);
+        if ($validation->fails()) {
+            return return_msg(false, 'Validation Errors', [
+                'validation_errors' => $validation->getMessageBag()->getMessages(),
+            ]);
+        }
+        $rows = [];
+        $file = $data['file'];
+        // Open file & read line by line
+        if (($handle = fopen($file->getRealPath(), 'r')) !== false) {
+            $header = fgetcsv($handle, 1000, ','); // read header row
+
+            while (($i = fgetcsv($handle, 1000, ',')) !== false) {
+                $rows[] = [
+                    'name' => $i[0] ?? null,
+                    'phone' => $i[1] ?? null,
+                    'job' => $i[2] ?? null,
+                    'address' => $i[3] ?? null,
+                    'country_slug' => $data['country_slug'] ?? null,
+                    'created_at' => Carbon::now()->toDateTimeString(),
+                    'updated_at' => Carbon::now()->toDateTimeString(),
+                ];
+            }
+            fclose($handle);
+        }
+
+        $item = $this->contactModel->insert($rows);
         return return_msg(true, "", $item);
     }
 
